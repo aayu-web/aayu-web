@@ -1,11 +1,43 @@
-- 👋 Hi, I’m @aayu-web
-- 👀 I’m interested in ...coding
-- 🌱 I’m currently learning ...web development
-- 💞️ I’m looking to collaborate on ...web development
-- 📫 How to reach me ...gmail-jhaaayush677@gmail.com
-- ⚡ Fun fact: i love to code
+# Hi there, I'm Ayush 👋
 
-<!---
-aayu-web/aayu-web is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Aspiring Web Developer & Data Science Enthusiast**  
+Building interactive web applications and Machine Learning models.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Frameworks**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Machine Learning & Data Science**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+### 🚀 Key Projects
+
+* 📊 **[Customer-Segmentation](https://github.com/aayu-web/Customer-Segmentation)** – Unsupervised learning model to group customer datasets using K-Means clustering.
+* 🛡️ **[Fraud-Detection-system](https://github.com/aayu-web/Fraud-Detection-system)** – Machine learning model to identify fraudulent financial transactions.
+* 🫀 **[Heart-stroke-detection](https://github.com/aayu-web/Heart-stroke-detection)** – Predictive health risk model built using supervised classification algorithms.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=aayu-web&show_icons=true&theme=dark" alt="Ayush's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayu-web&layout=compact&theme=dark" alt="Top Languages" width="48%" />
+</p>
+
+---
+
+### 📫 Connect with Me
+
+- ✉️ **Email:** jhaaayush677@gmail.com
+- 🌐 **GitHub Profile:** [github.com/aayu-web](https://github.com/aayu-web)
