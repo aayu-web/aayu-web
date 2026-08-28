@@ -17,6 +17,9 @@ Building interactive web applications and Machine Learning models.
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![ANN](https://img.shields.io/badge/ANN-Neural_Networks-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN-Computer_Vision-4285F4?style=for-the-badge&logo=tensorflow&logoColor=white)
+![RNN](https://img.shields.io/badge/RNN-Sequential_Data-009688?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ---
 
