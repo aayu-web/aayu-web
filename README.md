@@ -23,13 +23,8 @@ Building interactive web applications and Machine Learning models.
 
 ---
 
-### 🚀 Key Projects
 
-* 📊 **[Customer-Segmentation](https://github.com/aayu-web/Customer-Segmentation)** – Unsupervised learning model to group customer datasets using K-Means clustering.
-* 🛡️ **[Fraud-Detection-system](https://github.com/aayu-web/Fraud-Detection-system)** – Machine learning model to identify fraudulent financial transactions.
-* 🫀 **[Heart-stroke-detection](https://github.com/aayu-web/Heart-stroke-detection)** – Predictive health risk model built using supervised classification algorithms.
 
----
 
 ### 📊 GitHub Stats
 
